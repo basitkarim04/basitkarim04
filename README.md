@@ -13,15 +13,15 @@
 
 - 🤝 I’m looking for help with [nexleads / qrCode](https://github.com/basitkarim04/NexLeads.git)
 
-- 👨‍💻 All of my projects are available at [https://basitkarim-portfolio.vercel.app/](http://basit-dev-portfolio.vercel.app/)
+- 👨‍💻 All of my projects are available at [http://basit-dev-portfolio.vercel.app/](http://basit-dev-portfolio.vercel.app/)
 
-- 📝 I regularly write articles on [https://basitkarim-portfolio.vercel.app/](http://basit-dev-portfolio.vercel.app/)
+- 📝 I regularly write articles on [http://basit-dev-portfolio.vercel.app/](http://basit-dev-portfolio.vercel.app/)
 
 - 💬 Ask me about **Mobile Apps, Saas Platforms.**
 
 - 📫 How to reach me **basit.karimkarim@gmail.com**
 
-- 📄 Know about my experiences [https://basitkarim-portfolio.vercel.app/](http://basit-dev-portfolio.vercel.app/)
+- 📄 Know about my experiences [http://basit-dev-portfolio.vercel.app/](http://basit-dev-portfolio.vercel.app/)
 
 - ⚡ Fun fact **an Enthusiastic Web/App Developer**
 
